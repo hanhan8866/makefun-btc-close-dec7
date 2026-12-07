@@ -2,7 +2,7 @@
 
 import os
 
-PREDICTION = "$47,200. Bitcoin gives back a little of its bounce and settles right on the Dec 6 close of $47,201, after recovering from the $42,000 Dec 5 low."
+PREDICTION = "$47,500: Binance BTC/USDT is trading near $47,650, so I expect a small pullback from the rebound rather than a deeper reversal into the close."
 
 if len(PREDICTION) < 1 or len(PREDICTION) > 240 or not PREDICTION.strip():
     raise SystemExit("prediction must be 1-240 non-blank characters")

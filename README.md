@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2/hanhan8866/makefun-btc-close-dec7/rank.svg)](https://make.fun/bounty/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)
 [![reward](https://make.fun/badge/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2/hanhan8866/makefun-btc-close-dec7/reward.svg)](https://make.fun/bounty/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2?utm_source=github&utm_medium=readme&utm_campaign=u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)
 
-One exact Bitcoin closing-price call for 7 December, with one sentence of reasoning tied to the bounce, the Dec 6 close and the Dec 5 low.
+One exact Bitcoin closing-price call for 7 December, with one sentence of reasoning tied to the current price near $47,650 and a small pullback into the close.
 
-> $47,200. Bitcoin gives back a little of its bounce and settles right on the Dec 6 close of $47,201, after recovering from the $42,000 Dec 5 low.
+> $47,500: Binance BTC/USDT is trading near $47,650, so I expect a small pullback from the rebound rather than a deeper reversal into the close.
 
 ## Run it
 
